@@ -3,17 +3,39 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>美股涨跌幅 · xvv</title>
+<title>我的关注 · xvv</title>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
     font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
     background: #0f1115; color: #e8e8e8; min-height: 100vh; padding: 32px 16px 48px;
   }
-  .wrap { max-width: 720px; margin: 0 auto; }
+  .wrap { max-width: 860px; margin: 0 auto; }
   a.back { color: #6ea8fe; text-decoration: none; font-size: 14px; }
   h1 { font-size: 26px; margin: 16px 0 6px; }
   .sub { color: #9aa0a6; font-size: 14px; line-height: 1.7; }
+  .cats { display: flex; gap: 8px; flex-wrap: wrap; margin: 18px 0 12px; }
+  .cat-btn {
+    border: 1px solid #26292f; background: #16181d; color: #e8e8e8;
+    border-radius: 999px; padding: 8px 16px; font-size: 14px; cursor: pointer;
+  }
+  .cat-btn.active { background: #1f6feb; border-color: #1f6feb; color: #fff; }
+  .syms { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+  .sym-btn {
+    border: 1px solid #26292f; background: #16181d; color: #e8e8e8;
+    border-radius: 10px; padding: 9px 13px; font-size: 14px; cursor: pointer;
+    text-align: left; line-height: 1.4;
+  }
+  .sym-btn b { display: block; font-size: 15px; }
+  .sym-btn span { color: #9aa0a6; font-size: 12px; }
+  .sym-btn.active { border-color: #1f6feb; background: #12233d; }
+  .chart-title { font-size: 16px; font-weight: 700; margin: 4px 0 8px; }
+  .chart-title small { color: #9aa0a6; font-weight: 400; font-size: 13px; margin-left: 6px; }
+  #tv_chart { height: 520px; border: 1px solid #26292f; border-radius: 12px; overflow: hidden; background: #131722; }
+  @media (max-width: 640px) { #tv_chart { height: 440px; } }
+  .chart-note { margin-top: 10px; font-size: 13px; color: #9aa0a6; line-height: 1.7; }
+  .chart-note a { color: #6ea8fe; text-decoration: none; }
+  hr.sep { border: none; border-top: 1px solid #26292f; margin: 36px 0 8px; }
   .idx { display: flex; gap: 10px; flex-wrap: wrap; margin: 18px 0 8px; }
   .idx .pill {
     border: 1px solid #26292f; border-radius: 10px; padding: 10px 14px;
@@ -42,12 +64,130 @@
 <body>
   <div class="wrap">
     <a class="back" href="/">← xvv</a>
-    <h1>美股涨跌幅前十</h1>
+    <h1>我的关注</h1>
+    <p class="sub">实时 K 线 · 点下面的股票切换图表，周期可在图里切换（1 分钟 / 5 分钟 / 15 分钟 / 日线）。</p>
+
+    <div class="cats" id="cats"></div>
+    <div class="syms" id="syms"></div>
+    <div class="chart-title" id="chart_title"></div>
+    <div id="tv_chart"></div>
+    <p class="chart-note">数据由 TradingView 提供 · <a id="tv_link" href="https://www.tradingview.com/symbols/NASDAQ-SNDK/" target="_blank" rel="noopener">在 TradingView 打开当前标的</a></p>
+
+    <hr class="sep">
+    <h1 style="font-size:22px">美股涨跌幅前十</h1>
     <p class="sub" id="meta">加载中…</p>
     <div class="idx" id="idx"></div>
     <div id="content"><p class="loading">正在加载最新数据…</p></div>
     <p class="note">数据来自每日 21:00 的美股报告（常规时段收盘价），仅供参考，不构成投资建议。</p>
   </div>
+
+<script type="text/javascript" src="https://s3.tradingview.com/tv.js"></script>
+<script>
+(function () {
+  var WATCH = [
+    { cat: "存储", items: [
+      { sym: "NASDAQ:SNDK", label: "SNDK", name: "SanDisk 闪迪" },
+      { sym: "NASDAQ:MU", label: "MU", name: "Micron 美光" },
+      { sym: "NASDAQ:WDC", label: "WDC", name: "Western Digital 西数" },
+      { sym: "NASDAQ:STX", label: "STX", name: "Seagate 希捷" }
+    ]},
+    { cat: "光电", items: [
+      { sym: "NYSE:COHR", label: "COHR", name: "Coherent" },
+      { sym: "NASDAQ:LITE", label: "LITE", name: "Lumentum" },
+      { sym: "NYSE:FN", label: "FN", name: "Fabrinet" },
+      { sym: "NASDAQ:AAOI", label: "AAOI", name: "Applied Optoelectronics" }
+    ]},
+    { cat: "其他", items: [
+      { sym: "NYSE:SPXC", label: "SPXC", name: "SPX Technologies" }
+    ]},
+    { cat: "指数", items: [
+      { sym: "SP:SPX", label: "SPX", name: "标普 500" },
+      { sym: "NASDAQ:IXIC", label: "IXIC", name: "纳斯达克综合" }
+    ]},
+    { cat: "黄金·加密", items: [
+      { sym: "OANDA:XAUUSD", label: "XAUUSD", name: "黄金" },
+      { sym: "BINANCE:BTCUSDT", label: "BTC", name: "比特币" },
+      { sym: "BINANCE:ETHUSDT", label: "ETH", name: "以太坊" }
+    ]}
+  ];
+  var allItems = {};
+  WATCH.forEach(function (g) {
+    g.items.forEach(function (it) { allItems[it.sym] = it; });
+  });
+  var currentSymbol = "NASDAQ:SNDK";
+  var currentCat = 0;
+  var tvWidget = null;
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function renderCats() {
+    document.getElementById("cats").innerHTML = WATCH.map(function (g, i) {
+      return '<button class="cat-btn' + (i === currentCat ? " active" : "") +
+        '" data-cat="' + i + '">' + esc(g.cat) + "</button>";
+    }).join("");
+    document.querySelectorAll(".cat-btn").forEach(function (b) {
+      b.addEventListener("click", function () {
+        currentCat = parseInt(b.dataset.cat, 10);
+        renderCats();
+        renderSyms();
+      });
+    });
+  }
+  function renderSyms() {
+    document.getElementById("syms").innerHTML = WATCH[currentCat].items.map(function (it) {
+      return '<button class="sym-btn' + (it.sym === currentSymbol ? " active" : "") +
+        '" data-sym="' + esc(it.sym) + '"><b>' + esc(it.label) + "</b><span>" +
+        esc(it.name) + "</span></button>";
+    }).join("");
+    document.querySelectorAll(".sym-btn").forEach(function (b) {
+      b.addEventListener("click", function () { switchSymbol(b.dataset.sym); });
+    });
+  }
+  function updateTitle() {
+    var it = allItems[currentSymbol];
+    document.getElementById("chart_title").innerHTML =
+      esc(it.name) + " <small>" + esc(it.label) + " · " + esc(currentSymbol) + "</small>";
+    document.getElementById("tv_link").href =
+      "https://www.tradingview.com/symbols/" + currentSymbol.replace(":", "-") + "/";
+  }
+  function switchSymbol(sym) {
+    currentSymbol = sym;
+    updateTitle();
+    renderSyms();
+    if (tvWidget) {
+      tvWidget.onChartReady(function () { tvWidget.chart().setSymbol(sym); });
+    }
+  }
+  function initChart() {
+    if (typeof TradingView === "undefined") {
+      document.getElementById("tv_chart").innerHTML =
+        '<p class="err" style="padding:20px">图表加载失败，可能是网络问题。请刷新重试，或点上面的链接去 TradingView 查看。</p>';
+      return;
+    }
+    tvWidget = new TradingView.widget({
+      "autosize": true,
+      "symbol": currentSymbol,
+      "interval": "15",
+      "timezone": "Asia/Shanghai",
+      "theme": "dark",
+      "style": "1",
+      "locale": "zh_CN",
+      "toolbar_bg": "#1e222d",
+      "enable_publishing": false,
+      "allow_symbol_change": true,
+      "studies": ["Volume@tv-basicstudies"],
+      "container_id": "tv_chart"
+    });
+  }
+  renderCats();
+  renderSyms();
+  updateTitle();
+  initChart();
+})();
+</script>
 <script>
 (function () {
   var url = "https://raw.githubusercontent.com/foxvvin/homepage/main/stocks.json?t=" + Date.now();
