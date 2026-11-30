@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>xvv</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: #0f1115; color: #e8e8e8; min-height: 100vh;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 40px 20px;
+  }
+  .wrap { max-width: 560px; width: 100%; text-align: center; }
+  h1 { font-size: 44px; font-weight: 700; letter-spacing: 2px; }
+  .tag { margin-top: 12px; color: #9aa0a6; font-size: 16px; line-height: 1.7; }
+  .links { margin-top: 32px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .links a {
+    display: inline-block; padding: 10px 22px; border-radius: 999px;
+    border: 1px solid #333; color: #e8e8e8; text-decoration: none; font-size: 15px;
+    transition: border-color .2s, background .2s;
+  }
+  .links a:hover { border-color: #6ea8fe; background: #1a2233; }
+  .section { margin-top: 48px; text-align: left; }
+  .section h2 { font-size: 17px; color: #9aa0a6; font-weight: 600; margin-bottom: 14px; letter-spacing: 1px; }
+  .card {
+    display: block; padding: 16px 18px; border: 1px solid #26292f; border-radius: 12px;
+    color: #e8e8e8; text-decoration: none; margin-bottom: 10px; background: #16181d;
+    transition: border-color .2s;
+  }
+  .card:hover { border-color: #6ea8fe; }
+  .card b { font-size: 16px; display: block; margin-bottom: 4px; }
+  .card span { color: #9aa0a6; font-size: 14px; line-height: 1.6; }
+  .foot { margin-top: 48px; color: #666; font-size: 13px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>xvv</h1>
+    <p class="tag">写代码，做 AI，做有意思的东西。</p>
+    <div class="links">
+      <a href="https://github.com/foxvvin" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://make.fun/@kq-x" target="_blank" rel="noopener">make.fun</a>
+    </div>
+    <div class="section">
+      <h2>项目</h2>
+      <a class="card" href="/demo/">
+        <b>Token Radar</b>
+        <span>未发币协议雷达：按隐含价值排序，附发行概率、期望价值与 farming 计划。</span>
+      </a>
+    </div>
+    <p class="foot">© xvv</p>
+  </div>
+</body>
+</html>
