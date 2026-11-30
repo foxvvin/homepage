@@ -139,6 +139,8 @@
   var currentSymbol = "NASDAQ:SNDK";
   var currentCat = 0;
   var tvWidget = null;
+  var chartReady = false;
+  var pendingSymbol = null;
 
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
@@ -179,8 +181,10 @@
     currentSymbol = sym;
     updateTitle();
     renderSyms();
-    if (tvWidget) {
-      tvWidget.onChartReady(function () { tvWidget.chart().setSymbol(sym); });
+    if (chartReady && tvWidget) {
+      tvWidget.chart().setSymbol(sym);
+    } else {
+      pendingSymbol = sym;
     }
   }
   function initChart() {
@@ -202,6 +206,13 @@
       "allow_symbol_change": true,
       "studies": ["Volume@tv-basicstudies"],
       "container_id": "tv_chart"
+    });
+    tvWidget.onChartReady(function () {
+      chartReady = true;
+      if (pendingSymbol) {
+        tvWidget.chart().setSymbol(pendingSymbol);
+        pendingSymbol = null;
+      }
     });
   }
   renderCats();
