@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美股涨跌幅 · xvv</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: #0f1115; color: #e8e8e8; min-height: 100vh; padding: 32px 16px 48px;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  a.back { color: #6ea8fe; text-decoration: none; font-size: 14px; }
+  h1 { font-size: 26px; margin: 16px 0 6px; }
+  .sub { color: #9aa0a6; font-size: 14px; line-height: 1.7; }
+  .idx { display: flex; gap: 10px; flex-wrap: wrap; margin: 18px 0 8px; }
+  .idx .pill {
+    border: 1px solid #26292f; border-radius: 10px; padding: 10px 14px;
+    background: #16181d; font-size: 14px; line-height: 1.5;
+  }
+  .idx .pill b { font-size: 15px; }
+  .up { color: #4ade80; } .down { color: #f87171; }
+  h2 { font-size: 18px; margin: 28px 0 12px; }
+  h2 .up, h2 .down { font-size: 18px; }
+  .row {
+    border: 1px solid #26292f; border-radius: 12px; background: #16181d;
+    padding: 14px 16px; margin-bottom: 10px;
+  }
+  .row .top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+  .row .tick { font-size: 17px; font-weight: 700; }
+  .row .tick small { color: #9aa0a6; font-weight: 400; font-size: 14px; margin-left: 6px; }
+  .row .pct { font-size: 17px; font-weight: 700; white-space: nowrap; }
+  .row .biz { color: #9aa0a6; font-size: 14px; margin-top: 4px; }
+  .row .why { font-size: 14px; line-height: 1.7; margin-top: 6px; }
+  .row .price { color: #9aa0a6; font-size: 13px; margin-top: 6px; }
+  .note { color: #9aa0a6; font-size: 13px; line-height: 1.7; margin-top: 24px; }
+  .err { color: #f87171; margin-top: 24px; line-height: 1.7; }
+  .loading { color: #9aa0a6; margin-top: 24px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="/">← xvv</a>
+    <h1>美股涨跌幅前十</h1>
+    <p class="sub" id="meta">加载中…</p>
+    <div class="idx" id="idx"></div>
+    <div id="content"><p class="loading">正在加载最新数据…</p></div>
+    <p class="note">数据来自每日 21:00 的美股报告（常规时段收盘价），仅供参考，不构成投资建议。</p>
+  </div>
+<script>
+(function () {
+  var url = "https://raw.githubusercontent.com/foxvvin/homepage/main/stocks.json?t=" + Date.now();
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function pct(v) { return (v > 0 ? "+" : "") + v.toFixed(2) + "%"; }
+  function row(s) {
+    var cls = s.change_pct >= 0 ? "up" : "down";
+    return '<div class="row"><div class="top"><span class="tick">' + esc(s.ticker) +
+      '<small>' + esc(s.name) + '</small></span><span class="pct ' + cls + '">' + pct(s.change_pct) + '</span></div>' +
+      '<div class="biz">' + esc(s.business) + '</div>' +
+      '<div class="why">' + esc(s.reason) + '</div>' +
+      '<div class="price">收盘价 $' + s.close + '</div></div>';
+  }
+  fetch(url).then(function (r) {
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    return r.json();
+  }).then(function (d) {
+    document.getElementById("meta").textContent =
+      "交易日：" + d.session_label + " · 口径：" + d.criteria;
+    document.getElementById("idx").innerHTML = d.indices.map(function (x) {
+      var cls = x.change_pct >= 0 ? "up" : "down";
+      return '<div class="pill"><b>' + esc(x.name) + '</b><br><span class="' + cls + '">' +
+        pct(x.change_pct) + '</span> · 收 ' + x.close.toLocaleString() + '</div>';
+    }).join("");
+    var html = "";
+    if (d.note) html += '<p class="sub" style="margin-top:10px">' + esc(d.note) + '</p>';
+    html += '<h2><span class="up">▲</span> 涨幅前十</h2>' + d.gainers.map(row).join("");
+    html += '<h2><span class="down">▼</span> 跌幅前十</h2>' + d.losers.map(row).join("");
+    document.getElementById("content").innerHTML = html;
+  }).catch(function (e) {
+    document.getElementById("content").innerHTML =
+      '<p class="err">数据加载失败，请稍后刷新重试。（' + esc(e.message) + '）</p>';
+  });
+})();
+</script>
+</body>
+</html>
