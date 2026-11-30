@@ -89,7 +89,9 @@
       { sym: "NASDAQ:SNDK", label: "SNDK", name: "SanDisk 闪迪" },
       { sym: "NASDAQ:MU", label: "MU", name: "Micron 美光" },
       { sym: "NASDAQ:WDC", label: "WDC", name: "Western Digital 西数" },
-      { sym: "NASDAQ:STX", label: "STX", name: "Seagate 希捷" }
+      { sym: "NASDAQ:STX", label: "STX", name: "Seagate 希捷" },
+      { sym: "NASDAQ:SKHY", label: "SKHY", name: "SK 海力士 ADR" },
+      { sym: "KRX:000660", label: "SKHYNIX", name: "SK 海力士（韩股）" }
     ]},
     { cat: "光电", items: [
       { sym: "NYSE:COHR", label: "COHR", name: "Coherent" },
@@ -97,17 +99,37 @@
       { sym: "NYSE:FN", label: "FN", name: "Fabrinet" },
       { sym: "NASDAQ:AAOI", label: "AAOI", name: "Applied Optoelectronics" }
     ]},
+    { cat: "芯片·AI", items: [
+      { sym: "NASDAQ:NVDA", label: "NVDA", name: "英伟达" },
+      { sym: "NASDAQ:AVGO", label: "AVGO", name: "博通" },
+      { sym: "NASDAQ:INTC", label: "INTC", name: "英特尔" },
+      { sym: "NASDAQ:CRWV", label: "CRWV", name: "CoreWeave" },
+      { sym: "NASDAQ:ANT", label: "ANT", name: "Anthropic" },
+      { sym: "NYSEARCA:SOXL", label: "SOXL", name: "半导体 3 倍做多 ETF" }
+    ]},
+    { cat: "科技", items: [
+      { sym: "NASDAQ:TSLA", label: "TSLA", name: "特斯拉" },
+      { sym: "NASDAQ:GOOGL", label: "GOOGL", name: "谷歌-A" }
+    ]},
+    { cat: "指数·ETF", items: [
+      { sym: "SP:SPX", label: "SPX", name: "标普 500" },
+      { sym: "NASDAQ:IXIC", label: "IXIC", name: "纳斯达克综合" },
+      { sym: "NASDAQ:QQQ", label: "QQQ", name: "纳指 100 ETF" },
+      { sym: "NYSEARCA:KORU", label: "KORU", name: "韩国 3 倍做多 ETF" }
+    ]},
+    { cat: "加密", items: [
+      { sym: "BINANCE:BTCUSDT", label: "BTC", name: "比特币" },
+      { sym: "BINANCE:ETHUSDT", label: "ETH", name: "以太坊" },
+      { sym: "BINANCE:SOLUSDT", label: "SOL", name: "Solana" },
+      { sym: "BINANCE:API3USDT", label: "API3", name: "API3" },
+      { sym: "BINANCE:BTWUSDT.P", label: "BTW", name: "Bitway（仅永续）" }
+    ]},
+    { cat: "黄金", items: [
+      { sym: "OANDA:XAUUSD", label: "XAUUSD", name: "黄金" },
+      { sym: "BINANCE:PAXGUSDT", label: "PAXG", name: "PAX Gold" }
+    ]},
     { cat: "其他", items: [
       { sym: "NYSE:SPXC", label: "SPXC", name: "SPX Technologies" }
-    ]},
-    { cat: "指数", items: [
-      { sym: "SP:SPX", label: "SPX", name: "标普 500" },
-      { sym: "NASDAQ:IXIC", label: "IXIC", name: "纳斯达克综合" }
-    ]},
-    { cat: "黄金·加密", items: [
-      { sym: "OANDA:XAUUSD", label: "XAUUSD", name: "黄金" },
-      { sym: "BINANCE:BTCUSDT", label: "BTC", name: "比特币" },
-      { sym: "BINANCE:ETHUSDT", label: "ETH", name: "以太坊" }
     ]}
   ];
   var allItems = {};
