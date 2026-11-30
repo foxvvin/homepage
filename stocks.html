@@ -139,8 +139,6 @@
   var currentSymbol = "NASDAQ:SNDK";
   var currentCat = 0;
   var tvWidget = null;
-  var chartReady = false;
-  var pendingSymbol = null;
 
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
@@ -181,11 +179,14 @@
     currentSymbol = sym;
     updateTitle();
     renderSyms();
-    if (chartReady && tvWidget) {
-      tvWidget.chart().setSymbol(sym);
-    } else {
-      pendingSymbol = sym;
+    // setSymbol / onChartReady 在这个免费嵌入版里不可靠，改成每次用新标的
+    // 重建整个图表（和首次加载 SNDK 的方式完全一样，所以一定能显示）。
+    if (tvWidget && tvWidget.remove) {
+      try { tvWidget.remove(); } catch (e) {}
     }
+    document.getElementById("tv_chart").innerHTML = "";
+    tvWidget = null;
+    initChart();
   }
   function initChart() {
     if (typeof TradingView === "undefined") {
@@ -206,13 +207,6 @@
       "allow_symbol_change": true,
       "studies": ["Volume@tv-basicstudies"],
       "container_id": "tv_chart"
-    });
-    tvWidget.onChartReady(function () {
-      chartReady = true;
-      if (pendingSymbol) {
-        tvWidget.chart().setSymbol(pendingSymbol);
-        pendingSymbol = null;
-      }
     });
   }
   renderCats();
