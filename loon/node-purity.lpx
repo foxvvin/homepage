@@ -1,7 +1,8 @@
-#!name=节点纯净度详情
-#!desc=使用 IPPure API 查询节点出口纯净度 (IP, ISP, 地区, 欺诈分数, 住宅/数据中心)。在节点或策略组页面长按/点开节点后运行此脚本。
-#!author=Veya
-#!icon=https://raw.githubusercontent.com/Orz-3/mini/master/Color/JP.png
+#!name = 节点纯净度详情
+#!desc = 使用 IPPure API 查询节点出口纯净度 (IP, ISP, 地区, 欺诈分数, 住宅/数据中心)。在节点或策略组页面点开节点后运行此脚本。
+#!author = Veya
+#!icon = https://raw.githubusercontent.com/Orz-3/mini/master/Color/JP.png
+#!type = normal
 
 [Script]
-generic script-path=https://raw.githubusercontent.com/foxvvin/homepage/main/loon/node-purity.js, tag=节点纯净度详情, img-url=checkmark.shield.fill.system
+generic then script("https://raw.githubusercontent.com/foxvvin/homepage/main/loon/node-purity.js") with tag="节点纯净度详情", img_url="checkmark.shield.fill.system", timeout=30
