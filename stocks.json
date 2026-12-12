@@ -1,1 +1,188 @@
-{"criteria":"全美普通股（含 ADS）、股价 ≥$5；涨幅榜与跌幅榜十只市值均 ≥$20亿。","gainers":[{"business":"临床阶段生物制药公司，研发减肥药 VK2735","change_pct":15.57,"close":40.39,"name":"Viking Therapeutics","reason":"连续第二天因未获证实的 AbbVie 收购传闻大涨；传闻源于 AbbVie 公务机多次飞往其总部所在地圣迭戈，双方均未确认。","ticker":"VKTX"},{"business":"媒体娱乐集团，旗下含 Paramount 等资产","change_pct":7.44,"close":6.93,"name":"Skydance Corporation","reason":"董事 Gerald Cardinale 本周在公开市场买入约 50 万美元股票；公司同时与导演 James Cameron 签署独家合作协议。","ticker":"SKYD"},{"business":"中国智能电动车制造商","change_pct":7.15,"close":8.54,"name":"XPeng（小鹏汽车）","reason":"宣布在香港设立 Physical AI 研发中心，称将成为其最大海外研发枢纽；自研 Turing AI 芯片获美国 BIS 分类认证的消息也缓解了出口管制担忧。","ticker":"XPEV"},{"business":"以哈萨克斯坦为核心的券商与金融服务集团","change_pct":5.57,"close":189.17,"name":"Freedom Holding","reason":"高管 Sergey Lukyanov 在 SEC 提起欺诈诉讼后买入约 160 万美元股票的 Form 4 披露提振信心，股价延续诉讼后暴跌的修复行情。","ticker":"FRHC"},{"business":"Comcast 分拆的有线电视网络与数字媒体公司","change_pct":5.42,"close":37.72,"name":"Versant Media Group","reason":"StoneX 首次覆盖给予买入评级，目标价 50 美元。","ticker":"VSNT"},{"business":"临床阶段生物科技公司，研发 LYTAC 蛋白降解疗法","change_pct":5.18,"close":40.81,"name":"Lycia Therapeutics","reason":"未见明确消息。","ticker":"LYCA"},{"business":"美国与英国汽车经销商集团","change_pct":5.15,"close":251.56,"name":"Group 1 Automotive","reason":"Zacks 当日汽车零售行业展望将该公司列为值得关注的标的，称其收购与资本配置优于同业。","ticker":"GPI"},{"business":"工业标识、安全与生产力解决方案制造商","change_pct":5.02,"close":76.81,"name":"Brady Corporation","reason":"2027 财年第一财季营收与调整后每股收益超预期，新增 1 亿美元回购授权，股价延续财报后的上涨。","ticker":"BRC"},{"business":"欧洲瓦楞包装与再生纸生产商，刚从 International Paper 分拆","change_pct":4.92,"close":10.23,"name":"DS Smith（ADS）","reason":"Jefferies 当日首次覆盖给予买入评级；该股 12 月 7 日刚分拆上市，换手极高。","ticker":"SMDS"},{"business":"卫星地球观测影像与数据公司","change_pct":4.57,"close":12.36,"name":"Planet Labs PBC","reason":"未见明确消息；公司当日盘后公布财报。","ticker":"PL"}],"indices":[{"change_pct":-2.91,"close":7046.57,"name":"标普 500"},{"change_pct":-3.03,"close":23334.34,"name":"纳斯达克"},{"change_pct":-3.13,"close":49148.59,"name":"道指"}],"losers":[{"business":"德国鞋履品牌（勃肯）","change_pct":-23.05,"close":25.01,"name":"Birkenstock Holding","reason":"2027 财年指引大幅低于预期：恒定汇率营收增速预计从 15% 降至 5%–6%，美洲市场预计零增长，美国 Boston 拖鞋库存过剩、需求疲软。","ticker":"BIRK"},{"business":"美国铀矿开采商","change_pct":-15.83,"close":5.05,"name":"Uranium Energy","reason":"2027 财年第一财季净亏损扩大至 5800 万美元（每股 0.12 美元，约为预期两倍），当季无铀销售，扩产受监管审批延迟拖累。","ticker":"UEC"},{"business":"AI 医疗数据与基因组检测公司","change_pct":-12.37,"close":54.55,"name":"Tempus AI","reason":"Wells Fargo 首次覆盖仅给予中性评级（目标价 64 美元），叠加 AI 股整体抛售。","ticker":"TEM"},{"business":"电气配电与控制设备制造商","change_pct":-11.98,"close":147.35,"name":"Powell Industries","reason":"Nscale 暂停数据中心项目后，数据中心电力设备股遭抛售；未见公司层面明确消息。","ticker":"POWL"},{"business":"燃气发动机与分布式能源设备制造商","change_pct":-11.62,"close":12.93,"name":"INNIO","reason":"Barclays 首次覆盖仅给予中性评级（目标价 19 美元），叠加 AI 电力基础设施股整体下跌及 IPO 锁定期刚到期。","ticker":"INIO"},{"business":"光网络设备制造商","change_pct":-11.61,"close":233.57,"name":"Ciena Corporation","reason":"第四财季营收同比增长 33% 并上调 2027 财年指引，但 1.28 亿美元库存减值令调整后每股收益 1.89 美元低于预期的约 2.08 美元。","ticker":"CIEN"},{"business":"南非贵金属矿商，产金与铂族金属","change_pct":-11.32,"close":7.99,"name":"Sibanye Stillwater（ADS）","reason":"金、银、铂价格当日大跌，贵金属矿股普跌；其 5 亿美元可转债转股截止临近，稀释担忧亦压制股价。","ticker":"SBSW"},{"business":"直销眼镜品牌","change_pct":-10.98,"close":21.81,"name":"Warby Parker","reason":"与谷歌、三星合作的智能眼镜当日上市，前期上涨后获利回吐；未见公司层面明确负面消息。","ticker":"WRBY"},{"business":"AI 数据中心开发与运营商","change_pct":-10.8,"close":11.64,"name":"Applied Digital","reason":"Nscale 因融资问题暂停大型数据中心项目，AI 数据中心运营商整体遭抛售，叠加美联储加息压力。","ticker":"APLD"},{"business":"美国锑与金矿开发商","change_pct":-10.5,"close":16.58,"name":"Perpetua Resources","reason":"贵金属价格大跌带动矿股普跌，未见公司层面明确消息。","ticker":"PPTA"}],"note":"11 月 CPI 同比仍达 3.7%，美联储前一日加息后市场押注 1 月再加息；Nscale 暂停为 Anthropic 建设的数据中心项目，引发 AI 融资担忧，三大指数均跌约 3%。","session_date":"2026-12-10","session_label":"2026年12月10日（周四）","updated_at":"2026-12-11T21:01:46+08:00"}
+{
+  "session_date": "2026-12-11",
+  "session_label": "2026年12月11日（周五）",
+  "updated_at": "2026-12-12T21:00:04+08:00",
+  "criteria": "全美普通股（含 ADS）、股价 ≥$5；涨幅榜与跌幅榜十只市值均 ≥$20亿。",
+  "indices": [
+    {
+      "name": "标普 500",
+      "change_pct": 0.28,
+      "close": 7066.17
+    },
+    {
+      "name": "纳斯达克",
+      "change_pct": 1.09,
+      "close": 23587.96
+    },
+    {
+      "name": "道指",
+      "change_pct": -0.31,
+      "close": 48993.88
+    }
+  ],
+  "note": "油价大跌约 6% 托起航空股、压垮能源股，芯片股在周四抛售后反弹，纳指领涨、道指收跌。",
+  "gainers": [
+    {
+      "ticker": "TRLN",
+      "name": "Treeline Biosciences",
+      "business": "临床阶段生物制药公司，研发肿瘤药物",
+      "close": 31.01,
+      "change_pct": 16.93,
+      "reason": "12 月 8 日与 Standard BioTools 的反向合并完成、12 月 9 日起以 TRLN 交易，合并后延续大涨；当日未见明确新催化剂。"
+    },
+    {
+      "ticker": "AGLT",
+      "name": "Agility Robotics",
+      "business": "人形机器人厂商，产品为 Digit 双足机器人",
+      "close": 10.42,
+      "change_pct": 14.07,
+      "reason": "花旗将目标价由 8 美元上调至 12 美元并维持买入评级，公司此前披露逾 3 亿美元有条件多年期 Digit 5 订单。"
+    },
+    {
+      "ticker": "ULCC",
+      "name": "Frontier Group（边疆航空）",
+      "business": "美国超低成本航空公司",
+      "close": 9.17,
+      "change_pct": 13.91,
+      "reason": "原油大跌约 6%，燃油成本下降预期带动航空股集体大涨。"
+    },
+    {
+      "ticker": "MMYT",
+      "name": "MakeMyTrip",
+      "business": "印度在线旅游平台，旗下含 Goibibo、redBus",
+      "close": 60.2,
+      "change_pct": 13.18,
+      "reason": "无公司层面新消息；油价下跌带动全球旅游股普涨，叠加空头回补。"
+    },
+    {
+      "ticker": "ALK",
+      "name": "Alaska Air Group（阿拉斯加航空）",
+      "business": "美国航空公司集团",
+      "close": 39.09,
+      "change_pct": 11.49,
+      "reason": "油价大跌、燃油成本预期下降，航空板块集体走强。"
+    },
+    {
+      "ticker": "UAL",
+      "name": "United Airlines（联合航空）",
+      "business": "美国大型航空公司",
+      "close": 113.19,
+      "change_pct": 10.81,
+      "reason": "油价大跌约 6% 提振航空股盈利预期，为标普 500 当日涨幅最大成分股。"
+    },
+    {
+      "ticker": "SHOP",
+      "name": "Shopify",
+      "business": "电商建站与商家软件平台",
+      "close": 161.28,
+      "change_pct": 10.31,
+      "reason": "摩根大通将其列为 2027 年三大互联网首选股之一，叠加假期商家销售额创纪录与科技股反弹。"
+    },
+    {
+      "ticker": "SEZL",
+      "name": "Sezzle",
+      "business": "先买后付（BNPL）支付平台",
+      "close": 151.5,
+      "change_pct": 9.9,
+      "reason": "先买后付板块集体反弹，假期消费数据强劲，同行 Affirm 等同步大涨。"
+    },
+    {
+      "ticker": "LTM",
+      "name": "LATAM Airlines",
+      "business": "拉丁美洲最大航空集团",
+      "close": 53.57,
+      "change_pct": 9.8,
+      "reason": "油价大跌带动全球航空股普涨，燃油成本下降预期利好航司。"
+    },
+    {
+      "ticker": "AAL",
+      "name": "American Airlines（美国航空）",
+      "business": "美国大型航空公司",
+      "close": 12.92,
+      "change_pct": 9.31,
+      "reason": "油价大跌约 6%，航空板块集体大涨。"
+    }
+  ],
+  "losers": [
+    {
+      "ticker": "GME",
+      "name": "GameStop",
+      "business": "游戏与电子产品零售商",
+      "close": 20.8,
+      "change_pct": -17.56,
+      "reason": "披露拟通过市价发行（ATM）出售最多 6 亿股新股、可能用于收购 eBay，股本稀释担忧引发抛售。"
+    },
+    {
+      "ticker": "IREN",
+      "name": "IREN",
+      "business": "比特币挖矿与 AI 数据中心运营商",
+      "close": 12.06,
+      "change_pct": -12.23,
+      "reason": "Nscale 暂停西弗吉尼亚 AI 数据中心建设引发 AI 基建融资担忧，新云厂商连续第二天大跌。"
+    },
+    {
+      "ticker": "FIZZ",
+      "name": "National Beverage",
+      "business": "饮料厂商，旗下含 LaCroix 气泡水",
+      "close": 35.19,
+      "change_pct": -11.16,
+      "reason": "财季 EPS 0.36 美元低于预期 0.45 美元，铝材与关税成本挤压毛利率，尽管营收增长 8%。"
+    },
+    {
+      "ticker": "CIFR",
+      "name": "Cipher Digital",
+      "business": "比特币挖矿与高性能计算数据中心开发商",
+      "close": 6.62,
+      "change_pct": -10.3,
+      "reason": "比特币走弱，挖矿与 AI 数据中心板块集体抛售。"
+    },
+    {
+      "ticker": "SSL",
+      "name": "Sasol",
+      "business": "南非综合化工与合成燃料生产商",
+      "close": 10.59,
+      "change_pct": -10.18,
+      "reason": "油价大跌约 6%，能源与化工板块承压。"
+    },
+    {
+      "ticker": "PTEN",
+      "name": "Patterson-UTI Energy",
+      "business": "陆地钻井与油田服务公司",
+      "close": 9.29,
+      "change_pct": -9.98,
+      "reason": "油价大跌引发钻机数量下降担忧，瑞银下调其目标价。"
+    },
+    {
+      "ticker": "MTDR",
+      "name": "Matador Resources",
+      "business": "美国页岩油气勘探开发商",
+      "close": 42.61,
+      "change_pct": -9.69,
+      "reason": "油价大跌拖累油气生产商，瑞银将目标价由 62 美元下调至 55 美元。"
+    },
+    {
+      "ticker": "MUR",
+      "name": "Murphy Oil",
+      "business": "海上油气勘探开发商",
+      "close": 27.44,
+      "change_pct": -9.53,
+      "reason": "油价大跌拖累能源股，瑞银将目标价由 40 美元下调至 34 美元。"
+    },
+    {
+      "ticker": "CRGY",
+      "name": "Crescent Energy",
+      "business": "美国油气勘探开发商",
+      "close": 9.34,
+      "change_pct": -9.5,
+      "reason": "油价大跌拖累油气生产商，瑞银将目标价由 18 美元下调至 16 美元。"
+    },
+    {
+      "ticker": "NOG",
+      "name": "Northern Oil and Gas",
+      "business": "非作业型油气权益投资公司",
+      "close": 19.53,
+      "change_pct": -9.42,
+      "reason": "油价大跌约 6%，油气勘探板块集体重挫。"
+    }
+  ]
+}
