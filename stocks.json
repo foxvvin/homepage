@@ -1,1 +1,188 @@
-{"criteria":"全美普通股（含 ADS）、股价 ≥$5；涨幅榜与跌幅榜十只市值均 ≥$20亿。","gainers":[{"business":"开发精神、成瘾及睡眠障碍药物的生物制药公司","change_pct":27.2,"close":67.91,"name":"Alkermes","reason":"公布 alixorexton 治特发性嗜睡二期 Vibrance-3 数据，达到主要及次要终点，计划 2027 年启动三期，多家投行上调目标价","ticker":"ALKS"},{"business":"专注神经系统疾病的临床阶段生物科技公司","change_pct":24.88,"close":52.86,"name":"Xenon Pharmaceuticals","reason":"azetukalner 治重度抑郁症三期 X-NOVA2 达到主要终点，6 周抑郁评分较安慰剂多改善 3.94 分","ticker":"XENE"},{"business":"增强型地热电站开发商","change_pct":22.59,"close":16.55,"name":"Fervo Energy","reason":"获美国能源部最高 48 亿美元贷款有条件承诺，用于犹他州 Cape Station 扩建新增 1GW 容量（尚未放款）","ticker":"FRVO"},{"business":"电子制造与供应链服务商，AI 数据中心为主要增长来源","change_pct":20.99,"close":287.42,"name":"Jabil","reason":"2027 财年一季度营收 125.5 亿美元、核心 EPS 4.96 美元均超预期，并大幅上调全年营收与 EPS 指引","ticker":"JBL"},{"business":"建筑与特种应用产品制造商，含数据中心液冷压力罐","change_pct":19.61,"close":64.95,"name":"Worthington Enterprises","reason":"2027 财年二季度销售额与调整后 EPS 均超预期，数据中心液冷罐业务下半年销售额有望翻倍","ticker":"WOR"},{"business":"单细胞与空间生物学仪器、耗材和软件供应商","change_pct":17.47,"close":71.67,"name":"10x Genomics","reason":"宣布与加州大学圣地亚哥分校 Moores 癌症中心开展多年合作，叠加生命科学工具股普涨","ticker":"TXG"},{"business":"晶圆级 AI 处理器及推理基础设施公司","change_pct":17.11,"close":127.61,"name":"Cerebras Systems","reason":"Susquehanna 首次覆盖给予 Positive 评级、目标价 150 美元，叠加芯片股整体反弹","ticker":"CBRS"},{"business":"在墨西哥等地运营银金矿山的加拿大矿商","change_pct":16.27,"close":7.79,"name":"Endeavour Silver","reason":"First Majestic 同意以约 26 亿美元全股票收购，折合每股 8.85 美元、溢价约 32%","ticker":"EXK"},{"business":"开发长效抗体、主攻银屑病等慢性皮肤病的临床阶段公司","change_pct":15.63,"close":121.75,"name":"Oruka Therapeutics","reason":"ORKA-001 二期 52 周数据积极后，以每股 100 美元增发 800 万股，募资规模扩大至 8 亿美元仍大涨","ticker":"ORKA"},{"business":"利用半导体平台合成 DNA 的合成生物学公司","change_pct":14.38,"close":115.91,"name":"Twist Bioscience","reason":"未见明确消息，生命科学工具股板块联动上涨","ticker":"TWST"}],"indices":[{"change_pct":1.17,"close":6974.08,"name":"标普 500"},{"change_pct":1.48,"close":23448.5,"name":"纳斯达克"},{"change_pct":0.43,"close":47916.42,"name":"道指"}],"losers":[{"business":"墨西哥等地银金矿开采商","change_pct":-10.96,"close":10.48,"name":"First Majestic Silver","reason":"宣布以约 26 亿美元全股票收购 Endeavour Silver，市场担忧稀释与溢价，同日银价亦跌约 1%","ticker":"AG"},{"business":"中枢神经系统药物公司，主力产品 Auvelity","change_pct":-9.79,"close":135.61,"name":"Axsome Therapeutics","reason":"首席商务官将于 2027 年 1 月 10 日前辞职且未公布继任者，叠加 Xenon 抑郁症数据带来的竞争担忧","ticker":"AXSM"},{"business":"开发癫痫、特发性震颤等神经系统精准疗法","change_pct":-8.57,"close":355.35,"name":"Praxis Precision Medicines","reason":"FDA 发出完整回复函拒绝批准罕见遗传性癫痫药 relutrigine，称 EMBOLD 研究设计与分析不足","ticker":"PRAX"},{"business":"全球设计型生活用品及潮玩零售商","change_pct":-8.11,"close":9.4,"name":"MINISO Group 名创优品","reason":"就加盟店员工社保缴纳等问题致歉并启动用工合规专项核查，港股同日亦跌","ticker":"MNSO"},{"business":"多元化控股公司，业务含 Kaplan 教育、电视广播、制造与医疗","change_pct":-6.64,"close":1072.11,"name":"Graham Holdings","reason":"未见明确消息；当日投资者日讨论 Kaplan 与 Purdue Global 合作提前终止安排，或为背景","ticker":"GHC"},{"business":"电动飞机、电推进系统及充电网络开发商","change_pct":-6.51,"close":14.21,"name":"BETA Technologies","reason":"未见明确消息，电动航空板块延续抛售","ticker":"BETA"},{"business":"基因药物公司，已上市皮肤病药物 Vyjuvek","change_pct":-6.39,"close":339.3,"name":"Krystal Biotech","reason":"公布 KB111 治 Hailey-Hailey 病小样本积极数据后反而放量下跌，未见明确负面消息","ticker":"KRYS"},{"business":"在澳门及新加坡经营综合度假村和赌场","change_pct":-6.09,"close":34.24,"name":"Las Vegas Sands","reason":"澳门 12 月首 13 天日均博彩毛收入同比约跌 7%，投行下调全月预测，股价跌至 52 周低位","ticker":"LVS"},{"business":"航空航天售后零部件、维修服务及电子技术供应商","change_pct":-5.86,"close":336.55,"name":"HEICO","reason":"四季度业绩超预期，但未给 2027 财年具体数字指引，Flight Support 有机增速放缓、经营现金流下降","ticker":"HEI"},{"business":"开发白血病疫苗及靶向癌症疗法","change_pct":-5.8,"close":10.72,"name":"SELLAS Life Sciences","reason":"SLS009 二期初步数据公布后连续第五个交易日下跌，市场担忧亚组优势缩小、生存获益未证实","ticker":"SLS"}],"note":"芯片股领涨反弹：中方称特朗普表示愿向中国出口更多芯片，叠加苹果与美光约 85 亿美元内存协议，费城半导体指数涨约 6%，三大指数结束连跌。","session_date":"2026-12-16","session_label":"2026年12月16日（周三）","updated_at":"2026-12-17T21:05:00+08:00"}
+{
+  "session_date": "2026-12-17",
+  "session_label": "2026年12月17日（周四）",
+  "updated_at": "2026-12-18T21:00:00+08:00",
+  "criteria": "全美普通股（含 ADS）、股价 ≥$5、收盘市值 ≥$20亿；涨幅榜与跌幅榜十只均满足该市值口径（低流动性 B 类股 WSO.B 当日仅成交约 330 股，未纳入）。",
+  "indices": [
+    {
+      "name": "标普 500",
+      "change_pct": 3.19,
+      "close": 7196.6
+    },
+    {
+      "name": "纳斯达克",
+      "change_pct": 4.14,
+      "close": 24420.18
+    },
+    {
+      "name": "道指",
+      "change_pct": 2.21,
+      "close": 48973.79
+    }
+  ],
+  "note": "AI 与芯片股连续第二天大涨，费城半导体指数涨约 8.7%，三大指数全线走高、11 个板块全部收涨。",
+  "gainers": [
+    {
+      "ticker": "AGLT",
+      "name": "Agility Robotics",
+      "business": "人形机器人厂商，产品为 Digit",
+      "close": 12.73,
+      "change_pct": 23.83,
+      "reason": "发布业务更新：客户管线增至 40 家、估算五年可服务市场约 90 亿美元，并披露 Digit 5 进展；花旗维持买入评级、目标价 12 美元"
+    },
+    {
+      "ticker": "AVRX",
+      "name": "Avere Therapeutics",
+      "business": "临床阶段生物科技公司，开发口服 IL-23 受体拮抗剂 AVR-001",
+      "close": 28.23,
+      "change_pct": 20.59,
+      "reason": "当日 8-K 披露与 NextCure 的反向合并已完成，并完成约 8.2 亿美元同步融资，公司称现金可支撑运营至 2029 年"
+    },
+    {
+      "ticker": "BMNR",
+      "name": "BitMine Immersion Technologies",
+      "business": "以太坊财库公司，兼营质押与比特币挖矿",
+      "close": 12.51,
+      "change_pct": 17.35,
+      "reason": "未见当日明确公司消息，随比特币、以太坊反弹及加密相关股普涨；背景是上周增持以太坊至约 610 万枚并回购约 1.21 亿美元股票"
+    },
+    {
+      "ticker": "GLXY",
+      "name": "Galaxy Digital",
+      "business": "加密资产金融服务商，并建设 AI/高性能计算数据中心",
+      "close": 10.48,
+      "change_pct": 16.19,
+      "reason": "加密相关股普涨，且公司披露 ERCOT 已确认其 Helios 园区 1.63GW 基础负荷电力容量"
+    },
+    {
+      "ticker": "CRDO",
+      "name": "Credo Technology Group",
+      "business": "AI 数据中心高速连接芯片厂商",
+      "close": 107.14,
+      "change_pct": 15.66,
+      "reason": "未见公司自身消息；AI 芯片板块大涨，Anthropic 拟融资约 170 亿美元采购英伟达芯片、商务部长 Lutnick 听证未出现新的不利消息"
+    },
+    {
+      "ticker": "ALAB",
+      "name": "Astera Labs",
+      "business": "AI 加速器连接芯片厂商",
+      "close": 237.81,
+      "change_pct": 14.66,
+      "reason": "未见公司自身消息，随 AI 芯片与连接芯片板块大涨"
+    },
+    {
+      "ticker": "PENG",
+      "name": "Penguin Solutions",
+      "business": "AI 数据中心系统与内存解决方案厂商",
+      "close": 43.29,
+      "change_pct": 14.07,
+      "reason": "未见明确公司消息，随科技硬件与 AI 基础设施股普涨"
+    },
+    {
+      "ticker": "KMX",
+      "name": "CarMax",
+      "business": "美国二手车零售商",
+      "close": 56.29,
+      "change_pct": 13.9,
+      "reason": "2027 财年三季度调整后 EPS 0.76 美元，远超约 0.42 美元预期，营收同比增 15.3% 至 66.8 亿美元，并上调全年利润率指引"
+    },
+    {
+      "ticker": "SITM",
+      "name": "SiTime",
+      "business": "MEMS 精密计时芯片厂商",
+      "close": 176.8,
+      "change_pct": 13.89,
+      "reason": "未见公司自身消息，随半导体板块大涨"
+    },
+    {
+      "ticker": "INFQ",
+      "name": "Infleqtion",
+      "business": "中性原子量子计算与量子传感公司",
+      "close": 9.95,
+      "change_pct": 13.84,
+      "reason": "量子计算股普涨；Rosenblatt 12 月 15 日首予买入评级、目标价 16 美元，及此前英国 1,400 万英镑量子系统合同的余温仍在，当日未见新的公司消息"
+    }
+  ],
+  "losers": [
+    {
+      "ticker": "GRAL",
+      "name": "GRAIL",
+      "business": "多癌种早筛血液检测公司，产品为 Galleri",
+      "close": 90.87,
+      "change_pct": -8.52,
+      "reason": "Galleri 获 FDA 批准后扩增发：以每股 91 美元发行普通股及预付认股权证，募资约 3.5 亿美元，摊薄压力"
+    },
+    {
+      "ticker": "FA",
+      "name": "First Advantage",
+      "business": "背景调查与身份验证服务商",
+      "close": 19.97,
+      "change_pct": -6.18,
+      "reason": "未见明确消息"
+    },
+    {
+      "ticker": "LEN",
+      "name": "Lennar",
+      "business": "美国住宅建筑商",
+      "close": 66.09,
+      "change_pct": -5.49,
+      "reason": "四季度调整后 EPS 0.79 美元远低于约 1.43 美元预期，交付与新订单低于指引，住房毛利率降至 12.2%，并指引下季约 11%"
+    },
+    {
+      "ticker": "PPC",
+      "name": "Pilgrim's Pride",
+      "business": "美国鸡肉加工商",
+      "close": 28.31,
+      "change_pct": -5.16,
+      "reason": "众议院司法委员会拟调查其 500 万美元就职典礼捐款与是否获得关税豁免等优待的关系"
+    },
+    {
+      "ticker": "SPOT",
+      "name": "Spotify Technology",
+      "business": "音乐与音频流媒体平台",
+      "close": 582.15,
+      "change_pct": -4.96,
+      "reason": "Wolfe Research 12 月 15 日将其降至 Peer Perform，Guggenheim 又因重组费用下调四季度经营利润预期"
+    },
+    {
+      "ticker": "JBS",
+      "name": "JBS N.V.",
+      "business": "全球肉类加工商，Pilgrim's Pride 母公司",
+      "close": 13.06,
+      "change_pct": -4.95,
+      "reason": "与子公司 Pilgrim's Pride 一同被众议院司法委员会调查捐款与关税优待关系，另有美国农业部调查背景"
+    },
+    {
+      "ticker": "SPHR",
+      "name": "Sphere Entertainment",
+      "business": "Sphere 沉浸式场馆运营商",
+      "close": 139.03,
+      "change_pct": -4.9,
+      "reason": "前一日宣布拟在奥兰多建 1.8 万座 Sphere 场馆后回落，正式协议、成本与时间表尚未确定；未见当日明确负面消息"
+    },
+    {
+      "ticker": "TKO",
+      "name": "TKO Group Holdings",
+      "business": "UFC 与 WWE 母公司，体育娱乐集团",
+      "close": 210.54,
+      "change_pct": -4.86,
+      "reason": "Seaport Research 12 月 16 日将其由买入降至中性，称股价已超过其 214 美元目标价、上行空间有限"
+    },
+    {
+      "ticker": "MSGE",
+      "name": "Madison Square Garden Entertainment",
+      "business": "麦迪逊广场花园等场馆与现场娱乐运营商",
+      "close": 79.36,
+      "change_pct": -4.48,
+      "reason": "12 月 16 日披露的 Form 4 显示 CEO James Dolan 等内部人 12 月 14 日合计出售逾 2,500 万美元股票"
+    },
+    {
+      "ticker": "ORKA",
+      "name": "Oruka Therapeutics",
+      "business": "开发慢性皮肤病生物药的临床阶段生物科技公司",
+      "close": 116.51,
+      "change_pct": -4.3,
+      "reason": "完成 920 万股、每股 100 美元的增发，募资约 9.2 亿美元，发行价低于市价带来摊薄压力"
+    }
+  ]
+}
