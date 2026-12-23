@@ -1,1 +1,188 @@
-{"criteria":"全美普通股、股价 ≥$5、收盘市值 ≥$20亿；涨幅榜与跌幅榜十只均满足该市值口径（LYNX、SDGR 收盘市值约 $20亿出头；低流动性 B 类股 BIO.B 当日仅成交约 740 股且 A 类股涨 1.38%，未纳入；VVVV 市值约 $9.5亿，未纳入）。","gainers":[{"business":"人形机器人厂商，Digit 用于仓储搬运","change_pct":19.87,"close":16.17,"name":"Agility Robotics","reason":"未见明确消息；上周公司披露 Digit 5 累计订单超 3 亿美元后股价连续大涨，当日延续涨势","ticker":"AGLT"},{"business":"卫星直连普通手机的太空蜂窝宽带运营商","change_pct":16.75,"close":32.83,"name":"AST SpaceMobile","reason":"AT&T、Verizon 与 T-Mobile 合资企业选其为首个卫星直连设备合作伙伴，商业服务目标 2027 年","ticker":"ASTS"},{"business":"国防科技公司，做军用连接与传感解决方案","change_pct":15.67,"close":17.49,"name":"Lyntris","reason":"未见明确消息；无公司新闻或评级变化，收盘接近 8 月 IPO 价 17.50 美元","ticker":"LYNX"},{"business":"卫星射频信号探测与地理空间情报公司","change_pct":12.69,"close":23.0,"name":"HawkEye 360","reason":"纽交所盘前节目披露其四季度以来签下约 1.35 亿美元全球国防合同，含欧洲盟友与北约相关订单","ticker":"HAWK"},{"business":"电动车厂商，做 R1/R2 车型与商用货车","change_pct":10.26,"close":13.86,"name":"Rivian Automotive","reason":"Piper Sandler 升至增持、目标价 20 美元，另有机构同步上调；市场亦看好其与 Uber 的自动驾驶出租车计划","ticker":"RIVN"},{"business":"无人机与反无人机系统及专用无线网络公司","change_pct":10.04,"close":5.15,"name":"Ondas","reason":"子公司 DZYNE 获美国陆军反无人机合同，金额最高 5 亿美元，涨势延续至第三天","ticker":"ONDS"},{"business":"临床阶段生物药企，开发螺旋肽疗法","change_pct":9.38,"close":38.73,"name":"Parabilis Medicines","reason":"上周启动首个全球三期注册试验 PEDESTAL（硬纤维瘤），当日又纳入 iSTOXX 全球指数","ticker":"PBLS"},{"business":"分子模拟软件与计算药物发现平台","change_pct":9.37,"close":26.72,"name":"Schrodinger","reason":"未见明确消息；无公司新闻、文件或评级变化","ticker":"SDGR"},{"business":"小型模块化核反应堆与先进核燃料开发商","change_pct":9.25,"close":10.39,"name":"X-Energy","reason":"与 Amazon、Vistra 达成协议，研究在 Beaver Valley 核电站建 12 台 Xe-100 机组共 960MW","ticker":"XE"},{"business":"精密光子、视觉与运动控制部件供应商，服务医疗与工业客户","change_pct":9.15,"close":143.16,"name":"Novanta","reason":"未见明确消息；无公司公告，报道称主要为动量与空头回补","ticker":"NOVT"}],"indices":[{"change_pct":0.66,"close":7349.16,"name":"标普 500"},{"change_pct":0.52,"close":25017.28,"name":"纳斯达克"},{"change_pct":0.45,"close":49799.83,"name":"道指"}],"losers":[{"business":"临床阶段药企，主攻肥胖与代谢病药物","change_pct":-27.72,"close":28.03,"name":"Viking Therapeutics","reason":"AbbVie 改为引进中国 Raynovent 的 GLP-1/GIP 肥胖药 RAY1225，市场对 AbbVie 收购 Viking 的预期落空","ticker":"VKTX"},{"business":"椰子水饮料公司","change_pct":-12.32,"close":55.22,"name":"The Vita Coco Company","reason":"上周五因 BTIG 首次覆盖买入评级大涨约 10% 后获利回吐，叠加资金撤出消费必需品板块；无公司消息","ticker":"COCO"},{"business":"临床阶段药企，开发内分泌与代谢病肽类疗法","change_pct":-11.48,"close":69.86,"name":"MBX Biosciences","reason":"未见明确消息；HC Wainwright 下调目标价至 105 美元，同日 AbbVie 引进同类 GLP-1/GIP 药物亦拖累板块","ticker":"MBX"},{"business":"大众化妆品与护肤品牌公司","change_pct":-9.4,"close":101.29,"name":"e.l.f. Beauty","reason":"随消费必需品板块普跌且跌幅远超板块；无公司专属消息","ticker":"ELF"},{"business":"AI 数据中心与比特币挖矿基础设施运营商","change_pct":-7.65,"close":10.38,"name":"TeraWulf","reason":"Cantor Fitzgerald 等下调目标价，市场担忧其 52.5 亿美元高息有担保票据带来的杠杆","ticker":"WULF"},{"business":"意大利奢侈男装集团","change_pct":-7.38,"close":9.91,"name":"Ermenegildo Zegna","reason":"家族 Form 4 文件被误读为内部人减持，实际为零对价的特殊投票股类别转换；跌势在文件披露前已开始","ticker":"ZGN"},{"business":"香氛、身体护理与家居香氛零售商","change_pct":-7.32,"close":13.92,"name":"Bath & Body Works","reason":"未见明确消息；随消费股走弱，收盘创 52 周新低，此前 JPMorgan 已降至减持","ticker":"BBWI"},{"business":"AI 数据中心开发与运营商","change_pct":-7.25,"close":11.38,"name":"Applied Digital","reason":"AI 数据中心股普跌，路透报道 Nscale 西弗吉尼亚项目部分坍塌及融资暂停再引担忧","ticker":"APLD"},{"business":"潜艇三明治快餐连锁加盟商","change_pct":-6.93,"close":18.13,"name":"Jersey Mike's Subs","reason":"未见明确消息；随餐饮零售股走弱，为 7 月 IPO 以来最大单日跌幅","ticker":"JMKE"},{"business":"AI 数据中心高速连接芯片厂商","change_pct":-6.7,"close":224.49,"name":"Astera Labs","reason":"上周大涨约 30% 后获利回吐，芯片股因国会推进对华芯片出口限制法案普跌；无公司消息","ticker":"ALAB"}],"note":"三大指数连续第四天上涨，能源与通信服务领涨，消费必需品逆势下跌，芯片设备与 AI 数据中心股承压。","session_date":"2026-12-21","session_label":"2026年12月21日（周一）","updated_at":"2026-12-22T21:00:00+08:00"}
+{
+  "session_date": "2026-12-22",
+  "session_label": "2026年12月22日（周二）",
+  "updated_at": "2026-12-23T20:59:00+08:00",
+  "criteria": "全美普通股、股价 ≥$5、收盘市值 ≥$20亿；涨幅榜与跌幅榜十只均满足该市值口径（已排除 ETF，如 IBIT）。",
+  "indices": [
+    {
+      "name": "标普 500",
+      "change_pct": -0.42,
+      "close": 7318.07
+    },
+    {
+      "name": "纳斯达克",
+      "change_pct": -1.08,
+      "close": 24745.98
+    },
+    {
+      "name": "道指",
+      "change_pct": -0.04,
+      "close": 49781.23
+    }
+  ],
+  "note": "众议院通过收紧对华芯片出口法案，芯片股大跌拖累三大指数结束四连涨；能源板块领涨，稀土股逆势大涨。",
+  "gainers": [
+    {
+      "ticker": "MP",
+      "name": "MP Materials",
+      "business": "美国稀土矿商，产稀土并建磁体产能",
+      "close": 40.83,
+      "change_pct": 13.95,
+      "reason": "中国商务部称将对美芯片出口法案采取反制，市场押注稀土受限；加上五角大楼2027年1月1日起禁用中国来源磁体的规则临近"
+    },
+    {
+      "ticker": "DAO",
+      "name": "Youdao（有道）",
+      "business": "网易旗下智能学习与翻译服务商",
+      "close": 17.86,
+      "change_pct": 9.5,
+      "reason": "未见明确消息"
+    },
+    {
+      "ticker": "USAR",
+      "name": "USA Rare Earth",
+      "business": "美国稀土开发与磁体厂商",
+      "close": 5.58,
+      "change_pct": 7.31,
+      "reason": "稀土板块联动：市场押注中国以稀土反制美芯片出口法案"
+    },
+    {
+      "ticker": "TREX",
+      "name": "Trex Company",
+      "business": "复合木塑露台与户外建材厂商",
+      "close": 51.55,
+      "change_pct": 6.18,
+      "reason": "未见明确消息"
+    },
+    {
+      "ticker": "MSTR",
+      "name": "Strategy",
+      "business": "持有大量比特币的财库公司，兼做商业智能软件",
+      "close": 61.51,
+      "change_pct": 6.09,
+      "reason": "尾盘比特币快速拉升，公司持有约85.5万枚比特币，股价随之走高"
+    },
+    {
+      "ticker": "KBR",
+      "name": "KBR",
+      "business": "工程与政府服务商",
+      "close": 37.88,
+      "change_pct": 5.87,
+      "reason": "当日加入标普小盘600指数，且其 Mission Technology Solutions 分拆为 Trinzic 的登记日（12月28日）临近"
+    },
+    {
+      "ticker": "VSNT",
+      "name": "Versant Media Group",
+      "business": "从 NBCUniversal 分拆的有线电视网络公司",
+      "close": 41.52,
+      "change_pct": 5.57,
+      "reason": "Access Industries 关联方同意收购 Brian Roberts 的 BRCC 所持全部 B 类股（约三分之一投票权）"
+    },
+    {
+      "ticker": "BEKE",
+      "name": "KE Holdings（贝壳）",
+      "business": "中国房产交易与居住服务平台",
+      "close": 19.0,
+      "change_pct": 5.44,
+      "reason": "未见明确消息"
+    },
+    {
+      "ticker": "AMRX",
+      "name": "Amneal Pharmaceuticals",
+      "business": "仿制药与专科药厂商",
+      "close": 22.96,
+      "change_pct": 5.13,
+      "reason": "Oppenheimer 维持增持评级并把目标价从27美元上调至30美元"
+    },
+    {
+      "ticker": "EXE",
+      "name": "Expand Energy",
+      "business": "美国天然气生产商",
+      "close": 85.89,
+      "change_pct": 4.96,
+      "reason": "寒冷天气预报推高天然气期货，天然气与能源股普遍走强"
+    }
+  ],
+  "losers": [
+    {
+      "ticker": "AXTI",
+      "name": "AXT",
+      "business": "化合物半导体衬底厂商（磷化铟等）",
+      "close": 34.58,
+      "change_pct": -15.04,
+      "reason": "芯片与光通信股随对华芯片出口法案大跌，Wedbush 又警告中国磷化铟厂商扩产威胁现有供应商"
+    },
+    {
+      "ticker": "CDNS",
+      "name": "Cadence Design Systems",
+      "business": "芯片设计软件（EDA）厂商",
+      "close": 277.71,
+      "change_pct": -13.86,
+      "reason": "众议院331比0通过收紧对华芯片与设备出口法案，市场担忧波及 EDA 软件在华销售，创2008年以来最大单日跌幅"
+    },
+    {
+      "ticker": "COHR",
+      "name": "Coherent",
+      "business": "光通信器件与激光厂商",
+      "close": 248.63,
+      "change_pct": -12.62,
+      "reason": "芯片出口法案与拟限制中国企业租用美国数据中心 AI 算力的规则，拖累 AI 供应链股票"
+    },
+    {
+      "ticker": "LEGN",
+      "name": "Legend Biotech（传奇生物）",
+      "business": "细胞疗法生物药企，产品为 Carvykti",
+      "close": 17.16,
+      "change_pct": -12.14,
+      "reason": "FDA 加速批准 Gilead/Kite 的竞品 BCMA CAR-T 疗法 Zenddmya，用于多发性骨髓瘤"
+    },
+    {
+      "ticker": "RGTI",
+      "name": "Rigetti Computing",
+      "business": "超导量子计算厂商",
+      "close": 11.39,
+      "change_pct": -10.88,
+      "reason": "量子计算股集体回吐上周涨幅，芯片出口政策又拖累科技板块"
+    },
+    {
+      "ticker": "SNPS",
+      "name": "Synopsys",
+      "business": "芯片设计软件与 IP 厂商",
+      "close": 422.1,
+      "change_pct": -10.68,
+      "reason": "对华芯片出口法案引发 EDA 股抛售，与 Cadence 同跌"
+    },
+    {
+      "ticker": "QBTS",
+      "name": "D-Wave Quantum",
+      "business": "量子退火计算厂商",
+      "close": 9.38,
+      "change_pct": -10.58,
+      "reason": "量子计算板块联动下跌，Rigetti、IonQ 同日均跌约10%"
+    },
+    {
+      "ticker": "CAMT",
+      "name": "Camtek",
+      "business": "半导体检测设备厂商",
+      "close": 80.42,
+      "change_pct": -10.19,
+      "reason": "芯片设备股随出口管制法案下跌，其跌幅大于 KLA、Lam Research 等同行"
+    },
+    {
+      "ticker": "IONQ",
+      "name": "IonQ",
+      "business": "离子阱量子计算厂商",
+      "close": 32.7,
+      "change_pct": -9.74,
+      "reason": "盘前登记约345万股供现有股东转售，加上量子板块整体回落"
+    },
+    {
+      "ticker": "CIFR",
+      "name": "Cipher Digital",
+      "business": "比特币挖矿与 AI 数据中心运营商",
+      "close": 6.65,
+      "change_pct": -9.52,
+      "reason": "KBW 等多家机构下调目标价，加密挖矿与数据中心股普遍回落"
+    }
+  ]
+}
