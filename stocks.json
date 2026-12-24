@@ -1,188 +1,188 @@
 {
-  "session_date": "2026-12-22",
-  "session_label": "2026年12月22日（周二）",
-  "updated_at": "2026-12-23T20:59:00+08:00",
-  "criteria": "全美普通股、股价 ≥$5、收盘市值 ≥$20亿；涨幅榜与跌幅榜十只均满足该市值口径（已排除 ETF，如 IBIT）。",
+  "session_date": "2026-12-23",
+  "session_label": "2026年12月23日（周三）",
+  "updated_at": "2026-12-24T21:04:16+08:00",
+  "criteria": "全美普通股、股价 ≥$5、收盘市值 ≥$20亿；涨幅榜与跌幅榜十只均满足该市值口径（AVEX 按全部股份类别计算市值约 $23亿）。",
   "indices": [
     {
       "name": "标普 500",
-      "change_pct": -0.42,
-      "close": 7318.07
+      "change_pct": 0.82,
+      "close": 7378.44
     },
     {
       "name": "纳斯达克",
-      "change_pct": -1.08,
-      "close": 24745.98
+      "change_pct": 1.14,
+      "close": 25028.96
     },
     {
       "name": "道指",
-      "change_pct": -0.04,
-      "close": 49781.23
+      "change_pct": 0.65,
+      "close": 50106.46
     }
   ],
-  "note": "众议院通过收紧对华芯片出口法案，芯片股大跌拖累三大指数结束四连涨；能源板块领涨，稀土股逆势大涨。",
+  "note": "芯片与 AI 股在周二抛售后反弹，油价大跌且中美贸易休战延长至 2027 年 7 月 10 日，三大指数收高，道指重回 50000 点上方。",
   "gainers": [
     {
-      "ticker": "MP",
-      "name": "MP Materials",
-      "business": "美国稀土矿商，产稀土并建磁体产能",
-      "close": 40.83,
-      "change_pct": 13.95,
-      "reason": "中国商务部称将对美芯片出口法案采取反制，市场押注稀土受限；加上五角大楼2027年1月1日起禁用中国来源磁体的规则临近"
+      "ticker": "SA",
+      "name": "Seabridge Gold",
+      "business": "金铜矿项目开发商，主力项目为不列颠哥伦比亚省的 KSM",
+      "close": 24.65,
+      "change_pct": 14.54,
+      "reason": "不列颠哥伦比亚省环境评估办公室再次认定 KSM 项目已“实质开工”，其环境评估证书在项目全生命周期内有效，公司当日公布该消息。"
     },
     {
-      "ticker": "DAO",
-      "name": "Youdao（有道）",
-      "business": "网易旗下智能学习与翻译服务商",
-      "close": 17.86,
-      "change_pct": 9.5,
-      "reason": "未见明确消息"
+      "ticker": "ANT",
+      "name": "Anthropic, PBC",
+      "business": "前沿 AI 模型公司，Claude 系列模型开发商",
+      "close": 152.91,
+      "change_pct": 10.92,
+      "reason": "两日跌约 11% 后反弹；Jefferies 重申买入并列为首选、目标价 165 美元，Dan Ives 给出 200 美元乐观情形，加上 Claude Opus/Sonnet 5.6 发布后 AI 股整体回升。"
     },
     {
-      "ticker": "USAR",
-      "name": "USA Rare Earth",
-      "business": "美国稀土开发与磁体厂商",
-      "close": 5.58,
-      "change_pct": 7.31,
-      "reason": "稀土板块联动：市场押注中国以稀土反制美芯片出口法案"
+      "ticker": "ALM",
+      "name": "Almonty Industries",
+      "business": "钨矿开采与开发商",
+      "close": 9.21,
+      "change_pct": 10.3,
+      "reason": "有报道称其韩国 Sangdong 钨矿/选厂已进入稳定连续运行；关键矿产板块也受中国或收紧出口消息提振。"
     },
     {
-      "ticker": "TREX",
-      "name": "Trex Company",
-      "business": "复合木塑露台与户外建材厂商",
-      "close": 51.55,
-      "change_pct": 6.18,
-      "reason": "未见明确消息"
+      "ticker": "APLD",
+      "name": "Applied Digital",
+      "business": "AI 数据中心开发商与房东",
+      "close": 11.58,
+      "change_pct": 8.43,
+      "reason": "未见公司专属公告；随其 Polaris Forge 1 租户 CoreWeave 上涨——Altimeter 的 Brad Gerstner 表示已重新买入 CoreWeave 与英伟达，称“便宜到不能忽视”，此前连跌两日后反弹。"
     },
     {
-      "ticker": "MSTR",
-      "name": "Strategy",
-      "business": "持有大量比特币的财库公司，兼做商业智能软件",
-      "close": 61.51,
-      "change_pct": 6.09,
-      "reason": "尾盘比特币快速拉升，公司持有约85.5万枚比特币，股价随之走高"
+      "ticker": "ABVX",
+      "name": "Abivax",
+      "business": "临床阶段生物科技公司，主力药 obefazimod 治疗溃疡性结肠炎",
+      "close": 81.85,
+      "change_pct": 7.75,
+      "reason": "公司向 FDA 提交 obefazimod 治疗中重度活动性溃疡性结肠炎的新药申请（NDA），盘后公布。"
     },
     {
-      "ticker": "KBR",
-      "name": "KBR",
-      "business": "工程与政府服务商",
-      "close": 37.88,
-      "change_pct": 5.87,
-      "reason": "当日加入标普小盘600指数，且其 Mission Technology Solutions 分拆为 Trinzic 的登记日（12月28日）临近"
+      "ticker": "ERAS",
+      "name": "Erasca",
+      "business": "临床阶段肿瘤生物科技公司，聚焦 RAS/MAPK 通路癌症",
+      "close": 19.64,
+      "change_pct": 7.73,
+      "reason": "未见明确消息；此前摩根士丹利等机构上调目标价，公司刚完成增发并引进 ERAS-182 全球权利。"
     },
     {
-      "ticker": "VSNT",
-      "name": "Versant Media Group",
-      "business": "从 NBCUniversal 分拆的有线电视网络公司",
-      "close": 41.52,
-      "change_pct": 5.57,
-      "reason": "Access Industries 关联方同意收购 Brian Roberts 的 BRCC 所持全部 B 类股（约三分之一投票权）"
+      "ticker": "VERA",
+      "name": "Vera Therapeutics",
+      "business": "免疫与肾病生物科技公司，产品 TRUTAKNA（atacicept）治疗 IgA 肾病",
+      "close": 30.46,
+      "change_pct": 7.63,
+      "reason": "FDA 受理并给予优先审评其补充生物制品许可申请，寻求 TRUTAKNA 在原发性 IgA 肾病的完全批准，PDUFA 目标日为 2027 年 5 月 3 日。"
     },
     {
-      "ticker": "BEKE",
-      "name": "KE Holdings（贝壳）",
-      "business": "中国房产交易与居住服务平台",
-      "close": 19.0,
-      "change_pct": 5.44,
-      "reason": "未见明确消息"
+      "ticker": "WING",
+      "name": "Wingstop",
+      "business": "鸡翅餐厅特许经营与运营商",
+      "close": 161.46,
+      "change_pct": 7.15,
+      "reason": "未见明确消息。"
     },
     {
-      "ticker": "AMRX",
-      "name": "Amneal Pharmaceuticals",
-      "business": "仿制药与专科药厂商",
-      "close": 22.96,
-      "change_pct": 5.13,
-      "reason": "Oppenheimer 维持增持评级并把目标价从27美元上调至30美元"
+      "ticker": "POWI",
+      "name": "Power Integrations",
+      "business": "高压电源转换模拟/混合信号芯片厂商",
+      "close": 46.23,
+      "change_pct": 6.95,
+      "reason": "未见明确消息。"
     },
     {
-      "ticker": "EXE",
-      "name": "Expand Energy",
-      "business": "美国天然气生产商",
-      "close": 85.89,
-      "change_pct": 4.96,
-      "reason": "寒冷天气预报推高天然气期货，天然气与能源股普遍走强"
+      "ticker": "CRWV",
+      "name": "CoreWeave",
+      "business": "AI 云与 GPU 基础设施服务商",
+      "close": 55.74,
+      "change_pct": 6.64,
+      "reason": "Altimeter 的 Brad Gerstner 在 CNBC 表示已在股价大跌后重新建仓 CoreWeave 与英伟达，称“便宜到不能忽视”；本周早些时候公司还宣布密西西比州逾 61 亿美元 AI 数据中心投资。"
     }
   ],
   "losers": [
     {
-      "ticker": "AXTI",
-      "name": "AXT",
-      "business": "化合物半导体衬底厂商（磷化铟等）",
-      "close": 34.58,
-      "change_pct": -15.04,
-      "reason": "芯片与光通信股随对华芯片出口法案大跌，Wedbush 又警告中国磷化铟厂商扩产威胁现有供应商"
+      "ticker": "AGLT",
+      "name": "Agility Robotics",
+      "business": "人形机器人公司，Digit 机器人用于仓储物流",
+      "close": 14.54,
+      "change_pct": -8.09,
+      "reason": "未见明确公司负面消息；此前大涨后获利回吐，大股东减持披露与转售登记带来供给担忧。"
     },
     {
-      "ticker": "CDNS",
-      "name": "Cadence Design Systems",
-      "business": "芯片设计软件（EDA）厂商",
-      "close": 277.71,
-      "change_pct": -13.86,
-      "reason": "众议院331比0通过收紧对华芯片与设备出口法案，市场担忧波及 EDA 软件在华销售，创2008年以来最大单日跌幅"
+      "ticker": "AVEX",
+      "name": "AEVEX Corp.",
+      "business": "国防科技公司，做无人系统、导航自主与战术系统",
+      "close": 19.5,
+      "change_pct": -7.58,
+      "reason": "未见公司负面消息；周二涨 9.16%、此前四周涨约 80% 后获利回吐，节前成交清淡放大跌幅。"
     },
     {
-      "ticker": "COHR",
-      "name": "Coherent",
-      "business": "光通信器件与激光厂商",
-      "close": 248.63,
-      "change_pct": -12.62,
-      "reason": "芯片出口法案与拟限制中国企业租用美国数据中心 AI 算力的规则，拖累 AI 供应链股票"
+      "ticker": "BRVE",
+      "name": "Braveheart Bio",
+      "business": "临床阶段生物科技公司，主力药 BHB-1893 为口服心肌肌球蛋白抑制剂、治疗肥厚型心肌病",
+      "close": 32.85,
+      "change_pct": -7.05,
+      "reason": "未见明确消息；IPO 后大涨的回调延续，核心 PCE 通胀高于预期也压制长久期生物科技股。"
     },
     {
-      "ticker": "LEGN",
-      "name": "Legend Biotech（传奇生物）",
-      "business": "细胞疗法生物药企，产品为 Carvykti",
-      "close": 17.16,
-      "change_pct": -12.14,
-      "reason": "FDA 加速批准 Gilead/Kite 的竞品 BCMA CAR-T 疗法 Zenddmya，用于多发性骨髓瘤"
+      "ticker": "WIX",
+      "name": "Wix.com",
+      "business": "网站搭建与在线商业平台",
+      "close": 56.46,
+      "change_pct": -6.74,
+      "reason": "未见公司公告；当日股东年会审议高管薪酬方案，且市场担忧核心建站业务增长停滞、AI 投入高企，中型软件股普遍走弱。"
     },
     {
       "ticker": "RGTI",
       "name": "Rigetti Computing",
-      "business": "超导量子计算厂商",
-      "close": 11.39,
-      "change_pct": -10.88,
-      "reason": "量子计算股集体回吐上周涨幅，芯片出口政策又拖累科技板块"
+      "business": "超导量子计算公司",
+      "close": 10.66,
+      "change_pct": -6.41,
+      "reason": "未见公司专属消息；量子计算股连续第二天回落，IonQ、D-Wave 同跌。"
     },
     {
-      "ticker": "SNPS",
-      "name": "Synopsys",
-      "business": "芯片设计软件与 IP 厂商",
-      "close": 422.1,
-      "change_pct": -10.68,
-      "reason": "对华芯片出口法案引发 EDA 股抛售，与 Cadence 同跌"
+      "ticker": "YOU",
+      "name": "Clear Secure",
+      "business": "身份验证公司，运营机场与场馆 CLEAR 通道/服务",
+      "close": 52.95,
+      "change_pct": -5.92,
+      "reason": "未见明确消息。"
     },
     {
-      "ticker": "QBTS",
-      "name": "D-Wave Quantum",
-      "business": "量子退火计算厂商",
-      "close": 9.38,
-      "change_pct": -10.58,
-      "reason": "量子计算板块联动下跌，Rigetti、IonQ 同日均跌约10%"
+      "ticker": "LYCA",
+      "name": "Lycia Therapeutics",
+      "business": "临床阶段生物科技公司，用 LYTAC 平台降解致病胞外蛋白，聚焦过敏与自身免疫病",
+      "close": 42.48,
+      "change_pct": -5.41,
+      "reason": "未见明确消息。"
     },
     {
-      "ticker": "CAMT",
-      "name": "Camtek",
-      "business": "半导体检测设备厂商",
-      "close": 80.42,
-      "change_pct": -10.19,
-      "reason": "芯片设备股随出口管制法案下跌，其跌幅大于 KLA、Lam Research 等同行"
+      "ticker": "KBR",
+      "name": "KBR, Inc.",
+      "business": "工程、政府服务与技术解决方案提供商",
+      "close": 35.84,
+      "change_pct": -5.39,
+      "reason": "未见明确消息；公司计划将 Mission Technology Solutions 分拆为 Trinzic（登记日 12 月 28 日、预计 1 月 4 日分派），前一日上涨后回落。"
     },
     {
-      "ticker": "IONQ",
-      "name": "IonQ",
-      "business": "离子阱量子计算厂商",
-      "close": 32.7,
-      "change_pct": -9.74,
-      "reason": "盘前登记约345万股供现有股东转售，加上量子板块整体回落"
+      "ticker": "DXC",
+      "name": "DXC Technology",
+      "business": "企业 IT 服务与技术解决方案提供商",
+      "close": 14.11,
+      "change_pct": -5.24,
+      "reason": "未见明确消息。"
     },
     {
-      "ticker": "CIFR",
-      "name": "Cipher Digital",
-      "business": "比特币挖矿与 AI 数据中心运营商",
-      "close": 6.65,
-      "change_pct": -9.52,
-      "reason": "KBW 等多家机构下调目标价，加密挖矿与数据中心股普遍回落"
+      "ticker": "ASTS",
+      "name": "AST SpaceMobile",
+      "business": "卫星直连手机移动宽带运营商",
+      "close": 28.56,
+      "change_pct": -5.18,
+      "reason": "未见新的公司消息；周一因成为 AT&T/Verizon/T-Mobile 合资公司的首个卫星直连战略伙伴大涨近 17% 后，连续第二日获利回吐，该合作仍为原则性协议、尚无最终合同。"
     }
   ]
 }
